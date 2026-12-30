@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Auto Style</string>
+    <string name="brand_title">اوتو ستايل — حارس رأس المال</string>
+    <string name="brand_subtitle">مبيعات، شراء بضاعة، تحويل عملات، مصروف رأس مال، تعويض عجز، وطباعة</string>
+    <string name="brand_code">AS</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">الرئيسية</string>
+    <string name="nav_ledger">السجل</string>
+    <string name="nav_studio">المصمم</string>
+
+    <!-- Header actions -->
+    <string name="action_print">طباعة التقرير</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_export">تصدير JSON</string>
+    <string name="action_import">استيراد JSON</string>
+    <string name="action_clear">تصفير السجل</string>
+
+    <!-- KPI labels -->
+    <string name="usd_title">الدولار الأمريكي (USD)</string>
+    <string name="syp_title">الليرة السورية الجديدة (SYP)</string>
+    <string name="badge_capital">رأس مال</string>
+    <string name="kpi_goods_cost">قيمة البضاعة (مباعة / مشتراة)</string>
+    <string name="kpi_cash_remaining">الكاش الفعلي المتبقي</string>
+    <string name="kpi_expense_capital">المصروف من رأس المال</string>
+    <string name="kpi_deficit_owed">عجز مستحق التعويض</string>
+
+    <!-- Tabs -->
+    <string name="tab_match">1. مطابقة مبيعات</string>
+    <string name="tab_purchase">2. شراء بضاعة</string>
+    <string name="tab_convert">3. تحويل عملات</string>
+    <string name="tab_expense">4. مصروف رأس مال</string>
+    <string name="tab_repay">5. تعويض عجز</string>
+
+    <!-- Filters -->
+    <string name="filter_all">الكل</string>
+    <string name="filter_match">مبيعات</string>
+    <string name="filter_purchase">شراء بضاعة</string>
+    <string name="filter_convert">تحويلات</string>
+    <string name="filter_expense">مصروفات</string>
+    <string name="filter_repay">تعويض</string>
+
+    <!-- Channels & Currencies -->
+    <string name="channel_drawer">درج (كاش)</string>
+    <string name="channel_sham">شام كاش</string>
+    <string name="currency_usd">دولار أمريكي (USD)</string>
+    <string name="currency_syp">ليرة سورية جديدة (SYP)</string>
+
+    <!-- Studio -->
+    <string name="studio_title">المصمم الصوتي باللمس</string>
+    <string name="studio_subtitle">المس أي جزء في الصورة وحدّد التعديل بصوتك أو نصاً</string>
+    <string name="studio_firebase_notice">ميزات الذكاء الاصطناعي المباشر (Live API و Nano Banana) تتطلب تفعيل Firebase. النتائج المعروضة حالياً هي معاينة نموذجية تجريبية.</string>
+    <string name="studio_pick_photo">اختر صورة</string>
+    <string name="studio_use_sample">صورة العرض</string>
+    <string name="studio_tap_hint">انقر على أي جزء من الصورة لتحديد نقطة التعديل</string>
+    <string name="studio_prompt_label">كيف تريد تعديل النقطة المحددة؟</string>
+    <string name="studio_prompt_placeholder">مثال: غيّر لون الجنط إلى أسود مطفي أو أضف إضاءة LED حمراء...</string>
+    <string name="studio_voice_start">تحدث بالتعديل</string>
+    <string name="studio_voice_stop">إيقاف التسجيل</string>
+    <string name="studio_apply_edit">معاينة التعديل (تجريبي)</string>
+    <string name="studio_mic_denied">يرجى السماح بصلاحية الميكروفون للتحدث أو استخدم الكتابة النصية.</string>
+    <string name="studio_mic_unavailable">ميزة التعرّف الصوتي غير متاحة على هذا الجهاز. يمكنك كتابة التعديل مباشرة.</string>
+    <string name="studio_sample_badge">معاينة نموذجية — يتطلب Firebase</string>
+
+    <!-- Dialogs & Empty States -->
+    <string name="empty_ledger_title">لا توجد حركات مسجّلة بعد</string>
+    <string name="empty_ledger_subtitle">ابدأ بتسجيل مطابقة مبيعات أو شراء بضاعة أو استورد نسخة JSON سابقة.</string>
+    <string name="edit_title">تعديل الحركة</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="save_edit">حفظ التعديل</string>
+    <string name="delete">حذف</string>
+    <string name="confirm_clear_title">تصفير السجل بالكامل؟</string>
+    <string name="confirm_clear_body">سيتم حذف جميع الحركات المالية المحفوظة محلياً على هذا الجهاز نهائياً. يُنصح بتصدير نسخة JSON قبل المتابعة.</string>
+    <string name="confirm_delete_title">حذف هذه الحركة؟</string>
+    <string name="confirm_delete_body">سيتم حذف الحركة وإعادة احتساب جميع الأرصدة والعجز تلقائياً.</string>
+    <string name="cd_brand_logo">شعار اوتو ستايل</string>
+    <string name="cd_edit_tx">تعديل الحركة</string>
+    <string name="cd_delete_tx">حذف الحركة</string>
+    <string name="cd_studio_canvas">صورة قابلة للمس لتحديد نقطة التعديل</string>
+</resources>

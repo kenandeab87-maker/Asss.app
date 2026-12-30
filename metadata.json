@@ -1,0 +1,6 @@
+{
+  "name": "Auto Style",
+  "description": "Capital and deficit guard for USD and SYP cash ledgers, plus a voice-guided point-and-edit image studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
