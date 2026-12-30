@@ -1,0 +1,4 @@
+      - name: Build Debug APK
+        run: |
+          chmod +x ./gradlew
+          ./gradlew assembleDebug --no-configuration-cache --stacktrace | tee build.log
